@@ -10,7 +10,7 @@
 [tools]
 actionlint = "1.7.12"
 jq = "1.8.2"
-ruby = "4.0.6"
+ruby = "4.0.10"
 shellcheck = "0.11.0"
 
 [tasks.actionlint]
